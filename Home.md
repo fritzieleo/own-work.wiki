@@ -1,6 +1,6 @@
 * Creating .tar file: Zipping file / directory
 > tar -czvf name-of-archive.tar.gz /path/to/directory-or-file
-Here’s what those switches actually mean:
+> Here’s what those switches actually mean:
 
 -c: Create an archive.
 -z: Compress the archive with gzip.
