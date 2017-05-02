@@ -32,3 +32,8 @@ For longer files:
 
 > less <path/your_file>
 lets you scroll and search (/ text to search Enter) in the file; press q to exit.
+
+* Open & edit text file in terminal:
+> vi text_file_name.txt
+To insert press 'Insert' or 'i' 
+To append press 'a'
