@@ -37,3 +37,7 @@ lets you scroll and search (/ text to search Enter) in the file; press q to exit
 > vi text_file_name.txt
 To insert press 'Insert' or 'i' 
 To append press 'a'
+
+
+* To copy files to server
+> scp path/to/source test@2.2.2.2:~/path/to/destination
