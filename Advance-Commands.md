@@ -11,3 +11,6 @@ If you want to get file contents together,
 
 > cat *.txt > file_content_output.text
 https://unix.stackexchange.com/questions/3770/how-to-merge-all-text-files-in-a-directory-into-one
+
+* Check number of filenames containint string 'test-'
+> ls -d *test-* | wc -l
