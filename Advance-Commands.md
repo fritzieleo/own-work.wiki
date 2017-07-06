@@ -14,3 +14,26 @@ https://unix.stackexchange.com/questions/3770/how-to-merge-all-text-files-in-a-d
 
 * Check number of filenames containint string 'test-'
 > ls -d *test-* | wc -l
+
+
+* To copy files containing certain string in the filename
+> $ mkdir NEWDIR
+
+> $ touch foo_file file_foo file_foo_file
+
+$ ls
+NEWDIR      file_foo    file_foo_file   foo_file
+
+> $ cp -v *foo NEWDIR/
+file_foo -> NEWDIR/file_foo
+
+> $ cp -v foo* NEWDIR/
+foo_file -> NEWDIR/foo_file
+
+> $ cp -v *foo* NEWDIR/
+file_foo -> NEWDIR/file_foo
+file_foo_file -> NEWDIR/file_foo_file
+foo_file -> NEWDIR/foo_file
+
+> $ ls NEWDIR/
+file_foo    file_foo_file   foo_file
