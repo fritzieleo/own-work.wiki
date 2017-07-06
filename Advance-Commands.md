@@ -13,7 +13,7 @@ If you want to get file contents together,
 https://unix.stackexchange.com/questions/3770/how-to-merge-all-text-files-in-a-directory-into-one
 
 * Check number of filenames containint string 'test-'
-> ls -d *test-* | wc -l
+> `ls -d *test-* | wc -l`
 
 
 * To copy files containing certain string in the filename
