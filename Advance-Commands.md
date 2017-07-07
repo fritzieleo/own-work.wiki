@@ -37,3 +37,13 @@ foo_file -> NEWDIR/foo_file
 
 > $ ls NEWDIR/
 file_foo    file_foo_file   foo_file
+
+* The syntax is:
+> rename 's/old/new/' files
+rename [options] 's/old/new/' files
+
+For example, rename all perl files (*.perl) to *.pl, enter:
+> rename 's/perl/pl/' *.perl
+
+OR
+> rename -v 's/perl/pl/' *.perl
